@@ -59,8 +59,11 @@ const { title = "Mona's Bookmark Manager App" } = Astro.props;
       * { box-sizing: border-box; }
       body {
         font-family: var(--font-body);
+        color: CanvasText;
+        background: radial-gradient(ellipse at 50% 0%, color-mix(in srgb, var(--accent) 10%, Canvas), Canvas 32rem);
         line-height: 1.5;
         max-width: 40rem;
+        min-height: 100vh;
         margin: 0 auto;
         padding: 2.5rem 1.25rem 4rem;
       }
